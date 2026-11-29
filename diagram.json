@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-pir-sensor", "id": "pir1", "top": -60, "left": 150, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -60, "left": 280, "attrs": { "color": "red" } },
+    { "type": "wokwi-serial-monitor", "id": "serial1", "top": -180, "left": 150, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "serial1:RX", "green", [ "v0" ] ],
+    [ "esp:RX", "serial1:TX", "green", [ "v0" ] ],
+    [ "pir1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "pir1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "pir1:OUT", "esp:D2", "green", [ "v0" ] ],
+    [ "esp:D4", "led1:A", "green", [ "v0" ] ],
+    [ "led1:C", "esp:GND.1", "black", [ "v0" ] ]
+  ]
+}
