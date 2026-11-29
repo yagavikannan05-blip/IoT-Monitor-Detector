@@ -13,10 +13,10 @@ void loop() {
 
   if (motionDetected == HIGH) {
     digitalWrite(LED_PIN, HIGH);
-    Serial.println("⚠️ ALERT: Motion Detected!");
-    Serial.println("📧 Triggering IFTTT Webhook... Email Sent to User!");
+    Serial.println("ALERT: Motion Detected!");
+    Serial.println("Triggering IFTTT Webhook... Email Sent to User!");
     Serial.println("-------------------------");
-    delay(3000); // 3 seconds cooldown to prevent spam
+    delay(3000); // 3 seconds cooldown
   } else {
     digitalWrite(LED_PIN, LOW);
   }
